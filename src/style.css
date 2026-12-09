@@ -331,3 +331,124 @@ footer .disclaimer { max-width:700px; margin:16px auto; line-height:1.8; }
   .consultation-highlight { padding: 21px 17px; }
   .consultation-highlight strong { font-size: 22px; }
 }
+
+
+/* ACTUALIDAD PREVISIONAL - FALLO AGUIRRE */
+.actualidad {
+  background: linear-gradient(135deg,#101d2d,#080e19 75%);
+  border-top: 1px solid #c9a96b35;
+  border-bottom: 1px solid #c9a96b35;
+}
+.actualidad-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
+}
+.actualidad-heading h2 {
+  font: 500 clamp(43px,5.4vw,66px)/1.05 var(--serif);
+  margin: 18px 0;
+}
+.actualidad-heading h2 em { color: var(--gold-light); }
+.actualidad-bajada {
+  color: #b5bdc8;
+  font: 22px/1.55 var(--serif);
+}
+.actualidad-text > p {
+  color: #c0c5ce;
+  font-size: 12px;
+  line-height: 2;
+  margin: 0 0 20px;
+}
+.actualidad-text h3 {
+  color: var(--gold-light);
+  font: 500 30px var(--serif);
+  margin: 30px 0 10px;
+}
+.actualidad-relevancia {
+  margin-top: 28px;
+  padding: 25px;
+  border: 1px solid #c9a96b65;
+  background: #c9a96b0b;
+}
+.actualidad-relevancia span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+.actualidad-relevancia p {
+  color: #e4dfd5;
+  font: 21px/1.55 var(--serif);
+  margin: 15px 0 0;
+}
+.actualidad-aviso {
+  margin-top: 20px;
+  padding: 17px 20px;
+  border-left: 2px solid var(--gold);
+  background: #ffffff08;
+  color: #aeb7c4;
+  font-size: 10px;
+  line-height: 1.9;
+}
+.actualidad-btn { margin-top: 25px; }
+
+/* CRÉDITO DC DIGITAL */
+.dc-digital-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 30px 15px 10px;
+  margin-top: 28px;
+  border-top: 1px solid #c9a96b35;
+}
+.dc-credit-label {
+  color: #9299a4;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+.dc-credit-brand {
+  color: var(--gold-light);
+  font: 600 31px var(--serif);
+  letter-spacing: 3px;
+  transition: .25s;
+}
+.dc-credit-brand:hover { color: #fff; }
+.dc-credit-slogan {
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+.dc-credit-note {
+  color: #9299a4;
+  font-size: 9px;
+}
+.dc-credit-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 25px;
+  margin-top: 8px;
+}
+.dc-credit-links a {
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: 1px;
+  transition: .25s;
+}
+.dc-credit-links a:hover { color: #fff; }
+
+@media(max-width:700px) {
+  .actualidad-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .actualidad-heading h2 { font-size: 48px; }
+  .actualidad-bajada { font-size: 20px; }
+  .actualidad-relevancia { padding: 20px; }
+  .actualidad-relevancia p { font-size: 19px; }
+  .dc-credit-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}

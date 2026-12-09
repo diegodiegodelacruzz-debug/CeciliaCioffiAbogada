@@ -92,6 +92,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <nav class="nav" id="main-nav">
       <a href="#inicio">INICIO</a>
       <a href="#estudio">EL ESTUDIO</a>
+      <a href="#actualidad">ACTUALIDAD</a>
       <a href="#areas">ESPECIALIDADES</a>
       <a href="#profesional">PERFIL</a>
       <a href="#preguntas">PREGUNTAS</a>
@@ -142,6 +143,43 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           <p>El estudio brinda asesoramiento jurídico en distintas áreas del derecho, con atención personalizada y un enfoque centrado en comprender las circunstancias particulares de cada consulta.</p>
           <p>El primer paso es conocer tu situación, revisar la documentación disponible y analizar las alternativas legales que puedan corresponder. Cada caso requiere una evaluación propia.</p>
           <a class="text-link" href="${consulta('una entrevista con el estudio')}">CONVERSAR SOBRE MI CASO <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="actualidad section" id="actualidad">
+      <div class="section-tag">ACTUALIDAD — DERECHO PREVISIONAL</div>
+
+      <div class="actualidad-grid">
+        <div class="actualidad-heading">
+          <span class="mini-label">MOVILIDAD JUBILATORIA</span>
+          <h2>Fallo Aguirre: un antecedente sobre <em>movilidad previsional.</em></h2>
+          <div class="gold-line"></div>
+          <p class="actualidad-bajada">Un pronunciamiento relevante para el análisis de los haberes previsionales y su evolución frente a la inflación.</p>
+        </div>
+
+        <div class="actualidad-text">
+          <p>La Sala III de la Cámara Federal de la Seguridad Social declaró la inconstitucionalidad del artículo 32 de la Ley 24.241, según la modificación introducida por el artículo 1 de la Ley 27.609.</p>
+
+          <p>Consideró que la fórmula de movilidad había provocado una pérdida del poder adquisitivo de los haberes previsionales.</p>
+
+          <h3>Comparación con el IPC</h3>
+          <p>Ordenó que, en la etapa de ejecución, se compare la movilidad efectivamente otorgada con la variación del Índice de Precios al Consumidor (IPC), desde octubre de 2023 hasta el 1 de julio de 2024, fecha de plena vigencia del nuevo régimen establecido por el Decreto 274/2024.</p>
+
+          <h3>Diferencias e intereses</h3>
+          <p>También dispuso que las diferencias que resulten de dicha comparación se abonen con intereses.</p>
+
+          <div class="actualidad-relevancia">
+            <span>IMPORTANCIA DEL FALLO</span>
+            <p>Es un antecedente relevante en materia de reajuste previsional, porque reconoce el deterioro producido por la fórmula de movilidad de la Ley 27.609 y permite plantear la comparación con la evolución del IPC para determinar las diferencias correspondientes.</p>
+          </div>
+
+          <div class="actualidad-aviso">
+            Este antecedente no implica un reajuste automático para todas las personas jubiladas. La posible aplicación debe evaluarse individualmente, considerando las circunstancias y antecedentes de cada beneficio.
+          </div>
+
+          <a class="btn-gold actualidad-btn" href="${consulta('el Fallo Aguirre y movilidad previsional')}" target="_blank" rel="noopener">CONSULTAR MI SITUACIÓN PREVISIONAL ↗</a>
         </div>
       </div>
     </section>
@@ -300,6 +338,17 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <div class="footer-links"><a href="#inicio">INICIO</a><a href="#areas">ESPECIALIDADES</a><a href="#contacto">CONTACTO</a></div>
     <small>© 2026 · Todos los derechos reservados.</small>
     <small class="disclaimer">La información de este sitio es de carácter general y no constituye asesoramiento jurídico particular. El contenido no reemplaza la evaluación profesional de cada caso. Los requisitos y procedimientos pueden variar según la normativa vigente.</small>
+
+    <div class="dc-digital-credit">
+      <span class="dc-credit-label">DISEÑO Y DESARROLLO WEB</span>
+      <a class="dc-credit-brand" href="https://dcdigital.pages.dev/" target="_blank" rel="noopener">DC DIGITAL</a>
+      <span class="dc-credit-slogan">TU NEGOCIO. EN OTRA DIMENSIÓN.</span>
+      <span class="dc-credit-note">Sitio web desarrollado por DC Digital</span>
+      <div class="dc-credit-links">
+        <a href="https://www.instagram.com/ddelacruzdigital/" target="_blank" rel="noopener">INSTAGRAM @DDELACRUZDIGITAL</a>
+        <a href="https://dcdigital.pages.dev/" target="_blank" rel="noopener">DCDIGITAL.PAGES.DEV</a>
+      </div>
+    </div>
     <a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
   </footer>
 
